@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>进群免费领 - 名师精品授课视频</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            background-color: #f0f7ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: linear-gradient(180deg, #ffffff 0%, #e6f2ff 100%);
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        .header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        .title-30g {
+            font-size: 64px;
+            font-weight: 900;
+            font-style: italic;
+            color: #1a1a1a;
+            line-height: 1;
+        }
+        .badge {
+            background-color: #00f2ff;
+            color: #000;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+            line-height: 1.2;
+            text-align: center;
+            box-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+        }
+        .main-title {
+            font-size: 52px;
+            font-weight: 900;
+            color: #f5a623;
+            text-shadow: 2px 2px 0px #fff, -2px -2px 0px #fff, 2px -2px 0px #fff, -2px 2px 0px #fff, 4px 4px 0px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+            font-style: italic;
+        }
+        .tags {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            width: 100%;
+            margin-bottom: 35px;
+        }
+        .tag {
+            background-color: #ccfaff;
+            border-radius: 20px;
+            padding: 8px 12px;
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+        .tag-icon {
+            background-color: #1a1a1a;
+            color: #fff;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 6px;
+            font-size: 10px;
+        }
+        .qr-container {
+            background: #fff;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            width: 90%;
+            max-width: 320px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        .qr-image {
+            width: 100%;
+            display: block;
+            border-radius: 10px;
+        }
+        .footer-text {
+            color: #4a90e2;
+            font-size: 16px;
+            font-weight: bold;
+            border-top: 1px solid #4a90e2;
+            padding-top: 15px;
+            width: 90%;
+            text-align: center;
+            margin-top: auto;
+        }
+        
+        /* 适配PC端展示 */
+        @media (min-width: 501px) {
+            body {
+                background-color: #eef2f7;
+            }
+            .container {
+                min-height: 800px;
+                height: 90vh;
+                border-radius: 30px;
+                margin: 20px;
+            }
+        }
+
+        /* 动画效果 */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        .qr-container {
+            animation: pulse 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="title-30g">@30G</div>
+            <div class="badge">名师精品<br>授课视频</div>
+        </div>
+        
+        <div class="main-title">进群免费领</div>
+        
+        <div class="tags">
+            <div class="tag"><span class="tag-icon">✓</span> 房屋布局风水</div>
+            <div class="tag"><span class="tag-icon">✓</span> 公司店铺选址</div>
+            <div class="tag"><span class="tag-icon">✓</span> 看相识人秘术</div>
+            <div class="tag"><span class="tag-icon">✓</span> 财运桃花运势</div>
+        </div>
+        
+        <div class="qr-container">
+            <!-- 直接使用原图作为二维码展示，方便长按识别 -->
+            <img src="assets/poster.webp" alt="进群二维码" class="qr-image">
+        </div>
+        
+        <div class="footer-text">
+            截图保留到微信，长按识别入群！
+        </div>
+    </div>
+</body>
+</html>
