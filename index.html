@@ -97,18 +97,18 @@
         }
         .qr-container {
             background: #fff;
-            padding: 25px;
+            padding: 20px;
             border-radius: 20px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            width: 85%;
-            max-width: 300px;
+            width: 90%;
+            max-width: 320px;
             margin-bottom: 30px;
             position: relative;
         }
         .qr-image {
             width: 100%;
             display: block;
-            border-radius: 5px;
+            border-radius: 10px;
         }
         .footer-text {
             color: #4a90e2;
@@ -137,11 +137,11 @@
         /* 动画效果 */
         @keyframes pulse {
             0% { transform: scale(1); }
-            50% { transform: scale(1.03); }
+            50% { transform: scale(1.02); }
             100% { transform: scale(1); }
         }
         .qr-container {
-            animation: pulse 2.5s infinite ease-in-out;
+            animation: pulse 2s infinite ease-in-out;
         }
     </style>
 </head>
@@ -162,8 +162,8 @@
         </div>
         
         <div class="qr-container">
-            <!-- 仅展示裁剪后的二维码，方便用户长按识别 -->
-            <img src="assets/qr_only.webp" alt="进群二维码" class="qr-image">
+            <!-- 直接使用原图，不做任何修改 -->
+            <img src="assets/poster.webp" alt="进群二维码" class="qr-image">
         </div>
         
         <div class="footer-text">
